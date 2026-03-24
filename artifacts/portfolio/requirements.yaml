@@ -1,0 +1,13 @@
+packages:
+  "framer-motion": "For premium scroll animations, staggered reveals, and layout transitions"
+  "react-hook-form": "For robust contact form state management"
+  "@hookform/resolvers": "For Zod schema validation in the contact form"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-bg.png"
+    description: "Abstract 3D floating glassmorphism shapes with deep purple and neon blue glowing edges, dark slate background, highly professional and modern tech aesthetic"
+    aspect_ratio: "16:9"
+
+notes:
+  - "The API client generates React Query hooks in @workspace/api-client-react"
+  - "Using Framer Motion for scroll-triggered visual effects"

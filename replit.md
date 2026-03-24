@@ -48,6 +48,16 @@ Every package extends `tsconfig.base.json` which sets `composite: true`. The roo
 - `pnpm run build` — runs `typecheck` first, then recursively runs `build` in all packages that define it
 - `pnpm run typecheck` — runs `tsc --build --emitDeclarationOnly` using project references
 
+## Artifacts
+
+### `artifacts/portfolio` (`@workspace/portfolio`)
+
+Veena Tatuskar's personal portfolio website. Dark-themed React + Vite app with Framer Motion animations.
+
+- Sections: Hero, About, Skills, Certifications, Experience, Projects, Contact, Footer
+- Contact form POSTs to `/api/contact` and saves messages to DB
+- Packages: framer-motion, react-hook-form, @hookform/resolvers
+
 ## Packages
 
 ### `artifacts/api-server` (`@workspace/api-server`)

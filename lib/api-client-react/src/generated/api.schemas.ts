@@ -8,3 +8,20 @@
 export interface HealthStatus {
   status: string;
 }
+
+export interface ContactRequest {
+  /** @minLength 1 */
+  name: string;
+  email: string;
+  /** @minLength 1 */
+  message: string;
+}
+
+export interface ContactResponse {
+  success: boolean;
+  message: string;
+}
+
+export interface ErrorResponse {
+  error: string;
+}

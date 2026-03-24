@@ -1,0 +1,147 @@
+Create a complete, modern, responsive full-stack portfolio website for a Computer Science and Design student.
+
+### 👩‍💻 Personal Information
+Name: Veena Tatuskar  
+Age: 20  
+College: Tontadarya College of Engineering, Gadag  
+Branch: Computer Science and Design  
+CGPA: 8.0  
+Native Place: Koppal  
+
+---
+
+### 🎯 Goal
+Build a visually appealing, non-generic, creative yet professional portfolio website. It should feel modern, crisp, and engaging—not boring or template-like. Focus on clean UI, smooth animations, and strong visual hierarchy.
+
+---
+
+### 🧱 Tech Stack
+Use:
+- Frontend: React (with Vite or Next.js)
+- Styling: Tailwind CSS (preferred) or CSS Modules
+- Animations: Framer Motion or GSAP
+- Backend: Node.js + Express (for contact form handling)
+- Optional: MongoDB (to store messages) OR Email API (like Nodemailer)
+
+---
+
+### 🎨 Design Requirements
+- Use a modern color palette (dark theme preferred with accent colors like purple/blue gradient)
+- Clean typography (use Google Fonts like Poppins, Inter, or Montserrat)
+- Smooth scroll and micro-interactions
+- Section-based layout with good spacing
+- Glassmorphism / neumorphism touches (optional but subtle)
+- Responsive for mobile, tablet, desktop
+- Add hover effects, transitions, and subtle animations
+
+---
+
+### 📄 Sections to Include
+
+#### 1. Hero Section
+- Name + Title (Computer Science & Design Student)
+- Short tagline (creative + tech-focused)
+- CTA buttons (View Projects, Contact Me)
+- Animated background (gradient, particles, or shapes)
+
+---
+
+#### 2. About Section
+- Brief introduction
+- Education details:
+  - College name
+  - Branch
+  - CGPA
+- Personal touch (native place, passion)
+
+---
+
+#### 3. Skills Section
+Display skills in a modern way (cards or progress bars):
+
+- C, C++
+- Python Full Stack
+- Java (Basics)
+- HTML, CSS
+
+---
+
+#### 4. Certifications Section
+- Gen AI – TATA
+- Python Demonstration – Udemy
+- PowerBI – Simplilearn
+- Data Analytics – Deloitte Australia
+
+Display as cards with icons/logos.
+
+---
+
+#### 5. Internship Experience
+- Web Development Intern – Saiket Systems
+- Python Development Intern – Cognifyz
+- AI/ML Intern – BrainWave Matrix
+
+Include timeline or card layout.
+
+---
+
+#### 6. Additional Experience
+- Blockchain workshop by Hedera (with certification)
+- 6-hour Hackathon participation
+
+---
+
+#### 7. Projects Section
+Create visually appealing project cards with hover effects:
+
+- Credit Card Fraud Detection
+- Traffic Prediction
+- Kaggle Dataset Projects
+
+Each card should include:
+- Project title
+- Short description
+- Tech stack
+- Buttons (GitHub / Live Demo placeholder)
+
+---
+
+#### 8. Contact Section
+- Contact form (Name, Email, Message)
+- Backend integration using Express
+- Show success message after submission
+
+---
+
+### ✨ Extra Features
+- Sticky navbar with smooth scrolling
+- Dark/light mode toggle (optional)
+- Scroll animations (fade, slide)
+- Loader animation on page load
+- Footer with social links (GitHub, LinkedIn placeholders)
+
+---
+
+### 📱 Responsiveness
+Ensure:
+- Mobile-first design
+- Clean stacking layout on smaller screens
+- Hamburger menu for navigation
+
+---
+
+### 📦 Deliverables
+- Fully working frontend + backend
+- Organized folder structure
+- Clean, readable code
+- Comments explaining key parts
+- Instructions to run locally
+
+---
+
+### 🎯 Final Output Expectation
+The portfolio should:
+- Feel premium and modern
+- Reflect creativity + technical skills
+- Be visually engaging but not cluttered
+- Stand out from generic student portfolios

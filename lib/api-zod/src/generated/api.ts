@@ -14,3 +14,19 @@ import * as zod from "zod";
 export const HealthCheckResponse = zod.object({
   status: zod.string(),
 });
+
+/**
+ * Submit a contact message
+ * @summary Submit contact form
+ */
+
+export const SubmitContactBody = zod.object({
+  name: zod.string().min(1),
+  email: zod.string().email(),
+  message: zod.string().min(1),
+});
+
+export const SubmitContactResponse = zod.object({
+  success: zod.boolean(),
+  message: zod.string(),
+});
